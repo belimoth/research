@@ -1,0 +1,49 @@
+|[ Ocean ]
+|- by zone, vertically
+
+
+|[ Earth ]
+|- Waterbodies, waters
+|    |- Oceans, oceanic waters
+|    |    |- Pacific Ocean
+|    |    |- Atlantic Ocean
+|    |    |- Indian Ocean
+|    |    |- Antarctic Ocean
+|    |    |- Arctic Ocean
+|    |- Landlocked waters
+|    |    |- Landlocked oceans
+|    |    |    |- Caspian Sea
+|    |    |    |- Black Sea
+|    |    |- Salt lakes
+|    |    |    |- Aral sea
+|    |    |    |- more
+|    |    |- Freshater lakes
+
+
+
+|
+|- Landmasses, lands
+|    |- Continents, continental landmassses
+|    |    |- Afro-Eurasia
+|    |    |    |- Africa
+|    |    |    |    |-
+|    |    |    |- Eurasia
+|    |    |    |    |-
+|    |    |- America
+|    |    |- Antarctica
+|    |    |- Australia
+
+
+
+
+
+
+
+https://en.wikipedia.org/wiki/Landmass
+
+
+
+https://en.wikipedia.org/wiki/List_of_map_projections
+https://en.wikipedia.org/wiki/AuthaGraph_projection
+https://narukawa-lab.jp/archives/authagraph-map/
+https://kunimune.blog/2017/11/23/the-secrets-of-the-authagraph-revealed/
