@@ -1,0 +1,724 @@
+
+4100 mya |[ Life ]                                              --
+         |- Acytota                                             acellular life
+         |[ Cytota ]                                            cellular life, including LUCA
+3900 mya |[ Prokaryota ]                                        --
+         |- Bacteria / Monera                                   --
+2200 mya |[ Eukaryota ]                                         --
+         |- Excavata                                            --
+         |- * Diphoda / Bikonta                                 --
+         |- * Opimoda / Unikonta                                --
+
+
+
+
+
+         |[ Opimoda / Unikonta ]                                --
+         |- etc                                                 --
+         |[ Podiata ]                                           --
+         |- etc                                                 --
+1500 mya |[ Amorphea ]                                          --
+1400 mya |- * Amoebozoa                                   2,400 --
+         |[ Obazoa ]                                            --
+         |- etc                                                 --
+1275 mya |[ Ophisthokonta ]                                     --
+1100 mya |- * Holomycota                                        --
+1070 mya |[ Holozoa ]                                           --
+ 960 mya |[ Choanozoa ]                                         --
+         |- Choanoflagellates                                   --
+ 758 mya |[ Metazoa / Animalia ]                                animals (multicellular)
+         |- Porifera                                            poriferans; sponges
+ 743 mya |[ Eumetazoa ]                                         --
+         |- Ctenophora / Radiata 1                              ctenophorans; comb jellies
+         |[ Parahoxozoa ]                                       --
+         |- Placozoa                                            --
+         |[ Planulozoa ]                                        --
+         |- Cnidaria / Radiata 2                                --
+ 708 mya |[ Bilateria ]                                         bilaterians; bilateral animals
+         |- Xenacoelomorpha                                     --
+         |[ Nephrozoa ]                                         --
+         |- * Protostomia                                       protostomes
+ 692 mya |- * Deuterostomia                                     deuterostomes
+
+
+
+
+ 692 mya |[ Deuterostomia ]                                     deuterostomes
+         |- * Ambulacraria / Coelomopora                        ambulacrarians
+ 588 mya |[ Chordata ]                                          chordates
+         |- Cephalochordata                                     lancelets
+         |[ Olfactores ]                                        --
+>447 mya |- * Tunicata / Urochordata                      3,051 tunicates
+ 563 mya |[ Vertebrata / Craniata ]                             vertebrates
+         |-  Monorhina / Cyclostomi / Agnatha 1                 agnathans / jawless fish
+         |    |- Myxini                                         hagfish
+         |    |- Hyperoartia                                    lampreys
+         |[ Amphirhina ]                                        --
+         |- † Osteostraci / Agnatha 2                         † ostracoderms
+ 462 mya |[ Gnathostomata ]                                     jawed fish
+         |- † Placodermi                                      † placoderms
+         |[ Eugnathostomata ]                                   --
+         |- * Acanthodii / Teleostomi 1                         acanthodians / spiny sharks / stem cartilaginous fish
+ 429 mya |[ Osteichthyes / Teleostomi 2 / Euteleostomi ]        bony fish / bony vertebrates
+ 415 mya |- * Sarcopterygii                                     lobe-finned fish
+ 396 mya |- * Actinopterygii                                    ray-finned fish
+ -----------------------------------------------------------------------------------------------------
+
+               _   _                   _                        _ _
+     /\       | | (_)                 | |                      (_|_)
+    /  \   ___| |_ _ _ __   ___  _ __ | |_ ___ _ __ _   _  __ _ _ _
+   / /\ \ / __| __| | '_ \ / _ \| '_ \| __/ _ \ '__| | | |/ _` | | |
+  / ____ \ (__| |_| | | | | (_) | |_) | ||  __/ |  | |_| | (_| | | |
+ /_/    \_\___|\__|_|_| |_|\___/| .__/ \__\___|_|   \__, |\__, |_|_|
+                                | |                  __/ | __/ |
+                                |_|                 |___/ |___/
+
+-----------------------------------------------------------------------------------------------------
+Opimoda / Deuterostomia / Actinopterygii (done)
+-----------------------------------------------------------------------------------------------------
+ 396 mya |[ Actinopterygii ]                                    ray-finned fish
+         |- Cladistia / Polypteriformes                         bichir family
+		 |    |[ Polypteridae ]                                 --
+		 |    |- • Erpetoichthys calabaricus                  • reedfish
+         |    |[ Polypterus ]                                   bichirs
+         |    |- • Polypterus delhezi                         • barred bichir
+         |    |- • Polypterus endlicherii                     • saddled birchir
+         |    |- • Polypterus ornatipinnis                    • ornate bichir
+         |    |- • Polypterus retropinnis                     • west african bichir
+         |    |- • Polypterus senegalus                       • gray bichir
+ 350 mya |[ Actinopteri ]                                       --
+         |- * Chondrostei / Acipenseriformes                 26 --
+ 321 mya |[ Neopterygii ]                                       --
+ 297 mya |- * Holostei                                          --
+         |- * Teleostei                                         --
+
+-----------------------------------------------------------------------------------------------------
+
+   _____ _                     _               _       _
+  / ____| |                   | |             | |     (_)
+ | |    | |__   ___  _ __   __| |_ __ ___  ___| |_ ___ _
+ | |    | '_ \ / _ \| '_ \ / _` | '__/ _ \/ __| __/ _ \ |
+ | |____| | | | (_) | | | | (_| | | | (_) \__ \ ||  __/ |
+  \_____|_| |_|\___/|_| |_|\__,_|_|  \___/|___/\__\___|_|
+
+
+
+-----------------------------------------------------------------------------------------------------
+Opimoda / Deuterostomia / Actinopterygii / Chondrostei (todo)
+-----------------------------------------------------------------------------------------------------
+         |[ Chondrostei / Acipenseriformes ]            26 --
+ 137 mya |[ Acipenseroidei ]                            26 --
+         |- Polyodontidae                                1 paddlefish
+         |    |- • Polyodon spathula                     • american paddlefish
+         |    |- † Psephurus gladius                     † chinese paddlefish
+ 123 mya |[ Acipenseridae ]                             25 sturgeons
+         |- unnamed                                      2 --
+       20 mya | [ unnamed ]                              2 --
+         |    |- • Acipenser oxyrinchus                  • gulf sturgeon and atlantic sturgeon
+         |    |- • Acipenser sturio                      • european sea sturgeon
+  38 mya |[ unnamed ]                                   23 --
+  22 mya |- unnamed                                     14 --
+         |    |- • Huso huso                             • beluga / beluga sturgeon / great sturgeon
+       17 mya |[ Aciipenserinae ]                       13 --
+       16 mya |- unnamed                                 9 --
+         |  12 mya |- unnamed                            7 --
+         |    |    |    |- • Acipenser ruthenus          • sterlet
+         |    |   9 mya |[ unnamed ]                     6 --
+         |    |   5 mya |- unnamed                       2 --
+         |    |    |    |    |- • Acipenser brevirostrum • shortnose sturgeon
+         |    |    |    |    |- • Acipenser fulvescens   • lake sturgeon
+         |    |   4 mya |[ unnamed ]                     4 --
+         |    |    |    |- • Acipenser baerii            • siberian sturgeon
+         |    |    |    |- • Acipenser persicus          • persian sturgeon
+         |    |   1 mya |[ unnamed ]                     2 --
+         |    |    |    |- • Acipenser gueldenstaedtii   • russian sturgeon
+         |    |    |    |- • Acipenser naccarii          • adriatic sturgeon
+         |   9 mya |- unnamed                            2 --
+         |    |    |    |- • Acipenser dabryanus         • yangtze sturgeon
+         |    |    |    |- • Acipenser nudiventris       • fringebarbel sturgeon
+        4 mya |[ unnamed ]                               4 --
+         |    |- • Acipenser stellatus                   • starry sturgeon
+        1 mya |[ Pseudoscaphirhynchus ]                  3 central asian sturgeons
+         |    |- • Pseudoscaphirhynchus fedtschenkoi     • syr darya sturgeon
+         |    |- • Pseudoscaphirhynchus hermanni         • dwarf sturgeon
+         |    |- • Pseudoscaphirhynchus kaufmanni        • amu darya sturgeon
+  21 mya |- unnamed                                        --
+       14 mya |- unnamed                                 3 --
+         |    |    |- • Acipenser sinensis               • chinese sturgeon
+         |  10 mya |[ unnamed ]                          2 --
+         |    |    |- • Acipenser schrenckii             • japanese sturgeon
+         |    |    |- • Acipenser transmontanus          • white sturgeon
+       12 mya |- unnamed                                 3 --
+         |    |    |- • Huso dauricus                    • kaluga / river beluga
+         |   2 mya |[ unnamed ]                          2 --
+         |    |    |- • Acipenser medirostris            • green sturgeon
+         |    |    |- • Acipenser mikadoi                • sakhalin sturgeon
+   6 mya |- Scaphirhynchus                               3 north american sturgeons
+         |    |- • Scaphirhynchus albus                  • pallid sturgeon
+       1 mya |[ unnamed ]                               2 --
+         |    |- • Scaphirhynchus platorynchus           • shovelnose sturgeon
+         |    |- • Scaphirhynchus suttkusi               • alabama sturgeon
+-----------------------------------------------------------------------------------------------------
+
+  _    _       _           _       _
+ | |  | |     | |         | |     (_)
+ | |__| | ___ | | ___  ___| |_ ___ _
+ |  __  |/ _ \| |/ _ \/ __| __/ _ \ |
+ | |  | | (_) | | (_) \__ \ ||  __/ |
+ |_|  |_|\___/|_|\___/|___/\__\___|_|
+
+
+
+-----------------------------------------------------------------------------------------------------
+Opimoda / Deuterostomia / Actinopterygii / Holostei (todo)
+-----------------------------------------------------------------------------------------------------
+ 297 mya |[ Holostei ]                                   9 --
+         |- Amiiformes / Amiidae                         2 bowfins
+         |    |- • Amia calva                            • ruddy bowfin
+         |    |- • Amia ocellicauda                      • eyespot bowfin
+  75 mya |- Lepisosteiformes / Lepisosteidae             7 gars
+       17 mya |- Lepisosteus                             4 --
+         |    |    |- • Lepisosteus oculatus             • spotted gar
+         |    |    |- • Lepisosteus osseus               • longnose gar
+         |    |    |- • Lepisosteus plastostomus         • shortnose gar
+         |    |    |- • Lepisosteus platyrhincus         • florida gar
+        6 mya |- Atractosteus                            3 --
+         |    |    |- • Atractosteus spatula             • alligator gar
+         |    |    |- • Atractosteus tristoechu          • cuban gar
+         |    |    |- • Atractosteus tropicus            • tropical gar
+-----------------------------------------------------------------------------------------------------
+
+  _______   _                _       _
+ |__   __| | |              | |     (_)
+    | | ___| | ___  ___  ___| |_ ___ _
+    | |/ _ \ |/ _ \/ _ \/ __| __/ _ \ |
+    | |  __/ |  __/ (_) \__ \ ||  __/ |
+    |_|\___|_|\___|\___/|___/\__\___|_|
+
+
+
+-----------------------------------------------------------------------------------------------------
+Opimoda / Deuterostomia / Actinopterygii / Teleostei (todo)
+-----------------------------------------------------------------------------------------------------
+         |[ Teleostei ]                                    --
+         |- Eloposteoglossocephala                         --
+         |    |- Osteoglossomorpha                         --
+         |    |    |- Hiodontiformes                       mooneyes
+         |    |    |- Osteoglossiformes                    bonytongues, elephantfishes
+      175 mya |[ Elopomorpha ]                             --
+         |    |- Elopiformes                               tenpounders, tarpons
+         |    |[ unnamed ]                                 --
+         |    |- Albuliformes                              japanese gissu, bonefishes
+         |    |[ unnamed ]                                 --
+         |    |- Notacanthiformes                          deep sea spiny eels
+         |    |- Anguilliformes                            true eels
+ 224 mya |[ Clupeocephala ]                                --
+         |- Otocephala                                     --
+         |    |- Clupei / Clupeiformes                     herrings
+         |    |[ unnamed ]                                 --
+         |    |- Alepocephali / Alepocephaliformes         slickheads
+         |    |[ Ostariophysi ]                            --
+         |    |- Anatophysa / Gonorynchiformes             milkfish
+         |    |[ Otophysa ]                                --
+         |    |- Cypriniformes                             minnows, carps, loaches
+         |    |- Characiformes                             tetras, piranhas
+         |    |- Gymnotiformes                             knifefish, electric eels
+         |    |- Siluriformes                              catfish
+ 205 mya |[ Euteleostei ]                                  --
+         |- Lepidogalaxii / Lepidogalaxiformes             salamanderfish
+         |[ unnamed ]                                      --
+         |- Protacanthopterygii	                           --
+         |    |- Argentiniformes                           marine smelts
+         |    |- Galaxiiformes                             whitebait, mudfishes
+         |    |- Esociformes                               pike
+         |    |- Salmoniformes                             salmon, trout
+         |[ unnamed ]                                      --
+         |- Stomiati                                       --
+         |    |- Somiiformes                               dragonfish
+         |    |- Osmeriformes                              smelt
+ 163 mya |[ Neoteleostei ]                                 --
+         |- Ateleopodia / Ateleopodiformes                 jellynoses
+         |[ Eurypterygia ]                                 --
+         |- Aulopa / Aulopiformes                          lizardfish
+ 144 mya |[ Ctenosquamata ]                                --
+         |- Scopelomorpha / Myctophiformes                 lanternfish
+ 139 mya |[ Acanthomorpha ]                                --
+         |- unnamed
+         |    |- Lampriptergii / Lampriformes              oarfish, opah, ribbonfish
+         |    |[ Paracanthopterygii ]                      --
+         |    |- Percopsiformes                            troutperches
+         |    |[ unnamed ]                                 --
+         |    |- Zeiformes                                 dories
+         |    |[ unnamed ]                                 tube-eyes / thread-fins
+         |    |- Stylephoriformes                          --
+         |    |- Gadiformes                                cods
+         |[ unnamed ]                                      --
+         |- Polymixiipterygii / Polymixiiformes            beardfish
+         |[ Acanthopterygii ]                              --
+         |- Berycimorphaceae                               --
+         |[ unnamed ]                                      --
+         |- Holocentrimorphaceae                           --
+         |[ Percomorpha ]                                  --
+         |- Ophidiaria / Ophidiiformes                     cusk-eels
+         |[ unnamed ]                                      --
+         |- Batrachoidaria / Batrachoididae                toadfishes
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |    |- Pelagiaria / Scombriformes                tunas, mackerel, etc
+         |    |- Syngnatharia / Syngnathiformes            seahorses, seadragon, etc
+         |- Gobiaria                                       --
+         |    |- Gobiiformes                               gobies
+         |    |- Kurtiformes                               nurseryfishes, cardinalfishes
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |    |- unnamed                                   --
+         |    |    |- Anabantaria                          --
+         |    |    |    |- Anabantiformes                  snakeheads, siamese fighting fish, gouramies
+         |    |    |    |- Synbranchiformes                swamp eels
+         |    |    |[ Carangaria ]                         --
+         |    |    |- unnamed                              --
+         |    |    |    |- Polynemidae                     threadfins
+         |    |    |    |[ unnamed ]                        --
+         |    |    |    |- Lactariidae                     false trevally
+         |    |    |    |- Menidae                         moonfish
+         |    |    |[ unnamed ]                            --
+         |    |    |- Carangiformes 1                      --
+         |    |    |    |- Nematistiidae                   roosterfish
+         |    |    |    |- Echeneidae                      remoras
+         |    |    |    |- Coryphaenidae                   dolphinfish
+         |    |    |    |- Rachycentridae                  cobia
+         |    |    |[ unnamed ]                            --
+         |    |    |- Sphyraenidae                         barracudas
+         |    |    |[ unnamed ]                            --
+         |    |    |- unnamed                              --
+         |    |    |    |- Centropomidae                   snooks
+         |    |    |    |- Pleuronectiformes               flatfish
+         |    |    |[ unnamed ]                            --
+         |    |    |- Carangiformes 2                      --
+         |    |    |    |- Carangidae                      jacks
+         |    |    |[ unnamed ]                            --
+         |    |    |- Istiophoriformes                     billfish
+         |    |    |[ unnamed]                             --
+         |    |    |- Leptobramidae                        beachsalmons
+         |    |    |- Toxotidae                            archerfish
+         |    |[ Ovalentaria ]                             --
+         |    |- unnamed                                   --
+         |    |    |- Cichlomorphae                        --
+         |    |    |    |- Cichliformes                    --
+         |    |    |    |    |- Pholidichthyidae           convict blennies
+  71 mya |    |    |    |    |- * Cichlidae                cichlids
+         |    |    |    |- Polycentridae                   leaf fishes
+         |    |    |-Atherinomorphae                       --
+         |    |    |    |- Beloniformes                    needlefish, flying fish, halfbeaks
+         |    |    |    |[ unnamed ]                       --
+         |    |    |    |- Atheriniformes                  silversides, rainbowfish, etc
+         |    |    |    |- Cyprinodontiformes              tooth-carps
+         |    |[ unnamed ]                                 --
+         |    |- Ambassidae                                asiatic glassfishes
+         |    |[ unnamed ]                                 --
+         |    |- unnamed                                   --
+         |    |    |- Congrogadidae                        eel blenny
+         |    |    |- Pomacentridae                        damselfishes, clownfish
+         |    |[ unnamed ]                                 --
+         |    |- unnamed                                   --
+         |    |    |- Embiotocidae                         surfperches
+         |    |    |- Mugilomorphae / Mugiliformes         mullets
+         |    |[ unnamed ]                                 --
+         |    |- Lipogramma                                --
+         |    |[ unnamed ]                                 --
+         |    |- Plesiopidae                               roundheads
+         |    |[ unnamed ]                                 --
+         |    |- Pseudochromidae                           dottybacks
+         |    |[ unnamed ]                                 --
+         |    |- Grammatidae                               basslets
+         |    |[ unnamed ]                                 --
+         |    |- Opistognathidae                           jawfishes
+         |    |[ Blenniimorphae ]                          --
+         |    |- Blenniiformes                             blennies, clinids, sand stargazers
+         |    |- Gobiesociformes                           clingfishes
+         |[ Eupercaria ]                                   --
+         |- Gerreiformes                                   mojarras
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |    |- Uranoscopiformes                          stargazers
+         |    |[ unnamed ]                                 --
+         |    |- Centrogenyidae                            false scorpionfish
+         |    |- Labriformes                               wrasses, cales, parrotfish
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |    |- Perciformes                               perches, sticklebacks, scorpionfishes, etc
+         |    |[ unnamed ]                                 --
+         |    |- Centrarchiformes                          black basses, temperate perches, etc
+         |    |- Pempheriformes                            sweepers
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |     |- Moronidae                                temperate basses
+         |     |- Sillaginidae                             smelt-whitings
+         |[ unnamed ]                                      --
+         |- Ephippiformes                                  spadefishes, batfishes
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |    |- unnamed                                   --
+         |    |    |- Chaetodontiformes                    butterflyfishes
+         |    |    |- Sciaenidae                           drums, croakers
+         |    |[ unnamed ]                                 --
+         |    |- unnamed                                   --
+         |    |    |- Acanthuriformes                      surgeonfishes, ponyfishes
+         |    |    |- Monodactylidae                       moonyfishes, fingerfishes
+         |    |[ unnamed ]                                 --
+         |    |- Emmelichthyidae                           rovers
+         |    |[ unnamed ]                                 --
+         |    |- Pomacanthidae                             angelfishes
+         |    |[ unnamed ]                                 --
+         |    |- Lutjaniformes                             snappers
+         |    |[ unnamed ]                                 --
+         |    |- Callanthiidae                             splendid perches
+         |    |- Malacanthidae                             tilefishes
+         |- unnamed                                        --
+         |    |- Lobotiformes                              tripletails
+         |    |- Spariformes                               --
+         |[ unnamed ]                                      --
+         |- Siganidae                                      rabbitfishes
+         |[ unnamed ]                                      --
+         |- unnamed                                        --
+         |    |- Priacanthiformes                          bigeyes, bandfishes
+         |    |- Scatophagidae                             scats
+         |[ unnamed ]                                      --
+         |- Caproiformes                                   boarfishes
+         |[ unnamed ]                                      --
+  76 mya |- * Lophiiformes                                 anglerfishes
+  75 mya |- * Tetraodontiformes / Plectognathi             pufferfishes, triggerfishes, etc
+-----------------------------------------------------------------------------------------------------
+Cichlidae (todo)
+-----------------------------------------------------------------------------------------------------
+  71 mya |[ Cichlidae ]                                    cichlids
+         |- Etroplinae                                     indian and madagascan cichlids
+         |    |- Etroplus                                  --
+         |    |- Paretroplus                               --
+         |    |- Pseudetroplus                             --
+         |- Ptychochrominae                                malagasy cichlids
+         |- Pseudocrenilabrinae                            african cichlids
+  62 mya |- Cichlinae                                      american cichlids
+  41 mya |    |- unnamed                                   --
+         |    |    |- Cichlini                             --
+  13 mya |    |    |    |- Cichla                          peacock bass / brazilian tucunaré
+         |    |    |- Retroculini                          --
+   5 mya |    |    |    |- Retroculus                      --
+         |    |- Astronotini                               --
+         |    |- Chaetobranchini                           --
+         |    |- Geophagini                                --
+  36 mya |    |[ "Cichlasomatinae" ]                       --
+         |    |- Cichlasomatini                            --
+         |    |    |-
+         |    |- * Heroini                                 --
+-----------------------------------------------------------------------------------------------------
+Heroini (todo)
+-----------------------------------------------------------------------------------------------------
+         |[ Heroini ]                                      --
+  18 mya |- Nandopsis                                    3 --
+         |    |- ◦ Nandopsis haitiensis                  ◦ haitian cichlid / haitian parrot cichlid
+         |    |- ◦ Nandopsis ramsdeni                    ◦ --
+         |    |- ◦ Nandopsis tetracanthus                ◦ --
+  13 mya |- Hypsophrys                                   1 --
+         |    |- • Hypsophrys nicaraguensis              • moga / butterfly cichlid / nicaraguan cichlid / nicaraguan parrot cichlid
+  11 mya |- Heros                                        5 --
+         |    |- ◦ Heros efasciatus                      ◦ --
+         |    |- ◦ Heros liverifer                       ◦ --
+         |    |- ◦ Heros notatus                         ◦ --
+         |    |- ◦ Heros severus                         ◦ --
+         |    |- ◦ Heros spurius                         ◦ --
+  11 mya |- Hypselecara                                  2 --
+         |    |- ◦ Hypselecara coryphaenoides            ◦ --
+         |    |- • Hypselecara temporalis                • emerald cichlid / chocolate cichlid
+  10 mya |- Mesoheros                                    4 --
+         |    |- ◦ Mesoheros atromaculatus               ◦ --
+         |    |- ◦ Mesoheros festae                      ◦ --
+         |    |- ◦ Mesoheros gephyru                     ◦ --
+         |    |- ◦ Mesoheros ornatus                     ◦ --
+   9 mya |- Parachromis                                  5 --
+         |    |- ◦ Parachromis dovii                     ◦ guapote / wolf cichlid
+         |    |- ◦ Parachromis friedrichsthalii          ◦ yellowjacket cichlid
+         |    |- ◦ Parachromis loisellei                 ◦ --
+         |    |- ◦ Parachromis managuensis               ◦ jaguar cichlid / jaguar guapote
+         |    |- ◦ Parachromis motaguensis               ◦ false yellowjacket cichlid
+   9 mya |- Uaru                                         2 --
+         |    |- ◦ Uaru amphiacanthoides                 ◦ uaru / triangle cichlid
+         |    |- ◦ Uaru fernandezyepezi                  ◦ --
+   8 mya |- Herichthys                                  11 --
+         |    |- ◦ Herichthys bartoni                    ◦ mojarra caracolera / snail mojarra / barton's cichlid
+         |    |- ◦ Herichthys carpintis                  ◦ lowland cichlid / pearlscale cichlid
+         |    |- • Herichthys cyanoguttatus              • texas cichlid / rio grande cichlid
+         |    |- ◦ Herichthys deppii                     ◦ nautla cichlid
+         |    |- ◦ Herichthys labridens                  ◦ curve-bar cichlid
+         |    |- ◦ Herichthys minkleyi                   ◦ minkley's cichlid
+         |    |- ◦ Herichthys pame                       ◦ mojarra caracolera blanca / white snail mojarra
+         |    |- ◦ Herichthys pantostictus               ◦ chairel cichlid / atezca cichlid
+         |    |- ◦ Herichthys steindachneri              ◦ --
+         |    |- ◦ Herichthys tamasopoensis              ◦ tamasopo cichlid
+         |    |- ◦ Herichthys tepehua                    ◦ --
+   6 mya |- Australoheros                               29 --
+         |    |- ◦ Australoheros acaroides               ◦ --
+         |    |- ◦ Australoheros angiru                  ◦ --
+         |    |- ◦ Australoheros autrani                 ◦ --
+         |    |- ◦ Australoheros autochthon              ◦ --
+         |    |- ◦ Australoheros barbosae                ◦ --
+         |    |- ◦ Australoheros capixaba                ◦ --
+         |    |- ◦ Australoheros charrua                 ◦ --
+         |    |- • Australoheros facetus                 • chanchito / acara camaleao / chameleon cichlid
+         |    |- ◦ Australoheros forquilha               ◦ --
+         |    |- ◦ Australoheros guarani                 ◦ --
+         |    |- ◦ Australoheros ipatinguensis           ◦ --
+         |    |- ◦ Australoheros kaaygua                 ◦ --
+         |    |- ◦ Australoheros macacuensis             ◦ --
+         |    |- ◦ Australoheros macaensis               ◦ --
+         |    |- ◦ Australoheros mattosi                 ◦ --
+         |    |- ◦ Australoheros minuano                 ◦ --
+         |    |- ◦ Australoheros montanus                ◦ --
+         |    |- ◦ Australoheros muriae                  ◦ --
+         |    |- ◦ Australoheros paraibae                ◦ --
+         |    |- ◦ Australoheros perdi                   ◦ --
+         |    |- ◦ Australoheros ribeirae                ◦ --
+         |    |- ◦ Australoheros robustus                ◦ --
+         |    |- ◦ Australoheros sanguineus              ◦ --
+         |    |- ◦ Australoheros saquarema               ◦ --
+         |    |- ◦ Australoheros scitulus                ◦ --
+         |    |- ◦ Australoheros taura                   ◦ --
+         |    |- ◦ Australoheros tavaresi                ◦ --
+         |    |- ◦ Australoheros tembe                   ◦ --
+         |    |- ◦ Australoheros ykeregua                ◦ --
+   3 mya |- Cryptoheros                                  3 --
+         |    |- ◦ Cryptoheros chetumalensis             ◦ --
+         |    |- ◦ Cryptoheros cutteri                   ◦ --
+         |    |- ◦ Cryptoheros spilurus                  ◦ blue-eye cichlid
+   3 mya |- Mesonauta                                    6 flag cichlids
+         |    |- ◦ Mesonauta acora                       ◦ --
+         |    |- ◦ Mesonauta egregius                    ◦ --
+         |    |- ◦ Mesonauta festivus                    ◦ flag cichlid
+         |    |- ◦ Mesonauta guyanae                     ◦ --
+         |    |- ◦ Mesonauta insignis                    ◦ --
+         |    |- ◦ Mesonauta mirificus                   ◦ --
+   2 mya |- Pterophyllum                                 3 angelfish
+         |    |- ◦ Pterophyllum altum                    ◦ altum angelfish / deep angelfish / orinoco angelfish
+         |    |- • Pterophyllum scalare                  • angelfish / freshwater angelfish
+         |    |- ◦ Pterophyllum leopoldi                 ◦ dwarf angelfish / teardrop angelfish / roman-nosed angelfish
+         |- Amatitlania                                  9 --
+         |    |- ◦ Amatitlania altoflava                 ◦ --
+         |    |- ◦ Amatitlania coatepeque                ◦ lake coatepeque convict cichlid
+         |    |- ◦ Amatitlania kanna                     ◦ --
+         |    |- ◦ Amatitlania myrnae                    ◦ --
+         |    |- ◦ Amatitlania nanolutea                 ◦ --
+         |    |- • Amatitlania nigrofasciata             • convict cichlid
+         |    |- ◦ Amatitlania septemfasciata            ◦ --
+         |    |- ◦ Amatitlania sajica                    ◦ --
+         |    |- ◦ Amatitlania siquia                    ◦ --
+         |- Amphilophus                                 17 --
+         |    |- ◦ Amphilophus amarillo                  ◦ --
+         |    |- ◦ Amphilophus astorquii                 ◦ black midas cichlid
+         |    |- ◦ Amphilophus chancho                   ◦ --
+         |    |- • Amphilophus citrinellus               • midas cichlid / red devil cichlid
+         |    |- ◦ Amphilophus flaveolus                 ◦ --
+         |    |- ◦ Amphilophus globosus                  ◦ --
+         |    |- ◦ Amphilophus hogaboomorum              ◦ --
+         |    |- ◦ Amphilophus labiatus                  ◦ red devil cichlid
+         |    |- ◦ Amphilophus lyonsi                    ◦ --
+         |    |- ◦ Amphilophus margaritifer              ◦ --
+         |    |- ◦ Amphilophus sagittae                  ◦ --
+         |    |- ◦ Amphilophus supercilius               ◦ --
+         |    |- ◦ Amphilophus tolteca                   ◦ --
+         |    |- ◦ Amphilophus trimaculatus              ◦ trimac / three spot cichlid / red-eyed cichlid
+         |    |- ◦ Amphilophus viridis                   ◦ --
+         |    |- ◦ Amphilophus xiloaensis                ◦ --
+         |    |- ◦ Amphilophus zaliosus                  ◦ arrow cichlid
+         |- ◦ Archocentrus centrarchus                   ◦ flier cichlid
+         |- ◦ Astatheros macracanthus                    ◦ blackthroat cichlid
+         |- Caquetaia                                    3 --
+         |    |- ◦ Caquetaia kraussii                    ◦ --
+         |    |- ◦ Caquetaia myersi                      ◦ --
+         |    |- ◦ Caquetaia spectabilis                 ◦ --
+         |- Chuco                                        3 --
+         |    |- ◦ Chuco godmanni                        ◦ southern checkmark
+         |    |- ◦ Chuco intermedium                     ◦ northern checkmark
+         |    |- ◦ Chuco microphthalmus                  ◦ --
+         |- Cincelichthys                                2 --
+         |    |- ◦ Cincelichthys bocourti                ◦ chisel-tooth cichlid
+         |    |- ◦ Cincelichthys pearsei                 ◦ pantano cichlid
+         |- Cribroheros                                  8 --
+         |    |- ◦ Cribroheros alfari                    ◦ pastel cichlid
+         |    |- ◦ Cribroheros altifrons                 ◦ --
+         |    |- ◦ Cribroheros bussingi                  ◦ --
+         |    |- ◦ Cribroheros diquis                    ◦ --
+         |    |- ◦ Cribroheros longimanus                ◦ red-breast cichlid
+         |    |- ◦ Cribroheros rhytisma                  ◦ --
+         |    |- ◦ Cribroheros robertsoni                ◦ false firemouth cichlid
+         |    |- ◦ Cribroheros rostratus                 ◦ --
+         |- ◦ Chiapaheros grammodes                      ◦ --
+         |- ◦ Chocoheros microlepis                      ◦ --
+         |- ◦ Chortiheros wesseli                        ◦ honduran mojarra
+         |- ◦ Darienheros calobrensis                    ◦ --
+         |- ◦ Heroina isonycterina                       ◦ bujurqui
+         |- • Herotilapia multispinosa                   • rainbow cichlid
+         |- ◦ Hoplarchus psittacus                       ◦ --
+         |- ◦ Isthmoheros tuyrensis                      ◦ --
+         |- ◦ Kronoheros umbriferus                      ◦ turquoise cichlid / umbee chichlid
+         |- Maskaheros                                   2 --
+         |    |- ◦ Maskaheros argenteus                  ◦ white cichlid
+         |    |- ◦ Maskaheros regani                     ◦ almoloya cichlid
+         |- Mayaheros                                    2 --
+         |    |- ◦ Mayaheros beani                       ◦ green guapote
+         |    |- ◦ Mayaheros urophthalmus                ◦ mayan cichlid
+         |- ◦ Neetroplus nematopus                       ◦ false tropheus
+         |- ◦ Oscura heterospila                         ◦ montecristo cichlid
+         |- ◦ Panamius panamensis                        ◦ --
+         |- Paraneetroplus                               3 --
+         |    |- ◦ Paraneetroplus bulleri                ◦ bia cichlid
+         |    |- ◦ Paraneetroplus gibbiceps              ◦ teapa cichlid
+         |    |- ◦ Paraneetroplus nebuliferus            ◦ papaloapan cichlid
+         |- ◦ Petenia splendida                          ◦ bay snook
+         |- Rheoheros                                    2 --
+         |    |- ◦ Rheoheros coeruleus                   ◦ --
+         |    |- ◦ Rheoheros lentiginosus                ◦ freckled cichlid
+         |- Rocio                                        4 --
+         |    |- ◦ Rocio gemmata                         ◦ --
+         |    |- ◦ Rocio ocotal                          ◦ --
+         |    |- • Rocio octofasciata                    • jack dempsey cichlid
+         |    |- ◦ Rocio spinosissima                    ◦ --
+         |- Symphysodon                                  3 --
+         |    |- ◦ Symphysodon aequifasciatus            ◦ blue discus / brown discus
+         |    |- ◦ Symphysodon discus                    ◦ red discus
+         |    |- ◦ Symphysodon tarzoo                    ◦ green discus
+         |- Talamancaheros                               2 --
+         |    |- ◦ Talamancaheros sieboldii              ◦ siebold's cichlid
+         |    |- ◦ Talamancaheros underwoodi             ◦ --
+         |- ◦ Theraps irregularis                        ◦ arroya cichlid
+         |- Thorichthys                                  9 --
+         |    |- ◦ Thorichthys affinis                   ◦ yellow meeki
+         |    |- ◦ Thorichthys aureus                    ◦ blue flash
+         |    |- ◦ Thorichthys callolepis                ◦ san domingo cichlid
+         |    |- ◦ Thorichthys helleri                   ◦ yellow cichlid
+         |    |- ◦ Thorichthys maculipinnis              ◦ --
+         |    |- ◦ Thorichthys meeki                     ◦ firemouth cichlid
+         |    |- ◦ Thorichthys panchovillai              ◦ --
+         |    |- ◦ Thorichthys pasionis                  ◦ blackgullet cichlid
+         |    |- ◦ Thorichthys socolofi                  ◦ chiapas cichlid
+         |- Tomocichla                                   2 --
+         |    |- ◦ Tomocichla asfraci                    ◦ --
+         |    |- ◦ Tomocichla tuba                       ◦ tuba cichlid
+         |- ◦ Trichromis salvini                         ◦ --
+         |- Vieja                                        8 --
+         |    |- ◦ Vieja bifasciata                      ◦ twoband cichlid / red-spotted cichlid
+         |    |- ◦ Vieja breidohri                       ◦ angostura cichlid
+         |    |- ◦ Vieja fenestrata                      ◦ --
+         |    |- ◦ Vieja guttulata                       ◦ amatitlan cichlid
+         |    |- ◦ Vieja hartwegi                        ◦ tailbar cichlid
+         |    |- ◦ Vieja maculicauda                     ◦ blackbelt cichlid
+         |    |- ◦ Vieja melanurus                       ◦ quetzal cichlid / redhead cichlid / firehead cichlid
+         |    |- ◦ Vieja zonata                          ◦ oaxaca cichlid
+         |- ◦ Wajpamheros nourissati                     ◦ bluemouth cichlid
+-----------------------------------------------------------------------------------------------------
+Lophiiformes (todo)
+-----------------------------------------------------------------------------------------------------
+  76 mya |[ Lophiiformes ]                                 anglerfishes
+ basal 1 |- Lophioidei                                     --
+         |    |- Lophiidae                                 monkfishes, goosefishes
+ basal 2 |- Antennarioidei                                 --
+         |    |- Antennariidae                             frogfishes
+         |    |- Tetrabrachiidae                           tetrabrachid frogfishes
+         |    |- Lophichthyidae                            lophichthyid frogfishes
+         |    |- Brachionichthyidae                        handfishes / warty anglerfishes
+ basal 3 |- Chaunacoidei                                   --
+         |    |- Chaunacidae                               sea toad
+         |- Ogcocephaloidei                                --
+         |    |- Ogcocephalidae                            batfishes
+         |- Ceratioidei                                    --
+         |    |- Caulophrynidae                            fanfins
+         |    |- Neoceratiidae                             spiny seadevils
+         |    |- Melanocetidae                             black seadevils
+         |    |- Himantolophidae                           footballfishes
+         |    |- Diceratiidae                              double anglers
+         |    |- Oneirodidae                               dreamers
+         |    |- Thaumatichthyidae                         wolftrap anglers
+         |    |- Centrophrynidae                           prickly seadevils
+         |    |- Ceratiidae                                warty seadevils
+         |    |- Gigantactinidae                           whipnose anglers
+         |    |- Linophrynidae                             leftvents
+-----------------------------------------------------------------------------------------------------
+Tetraodontiformes (todo)
+-----------------------------------------------------------------------------------------------------
+  75 mya |[ Tetraodontiformes ]                            pufferfishes, triggerfishes, etc
+         |- unnamed                                        --
+         |    |- Triodontoidei / Triodontidae            1 --
+         |    |    |- • Triodon macropterus              • threetooth puffer
+         |    |[ unnamed ]                                 --
+         |    |- Triacanthoidei                            --
+         |    |    |- Triacanthodidae                      spikefishes
+         |    |    |    |- Hollardiinae                    --
+         |    |    |    |- Triacanthodinae                 --
+         |    |    |- Triacanthidae                        triplespines / tripodfishes
+       52 mya |- Ostracioidea                              --
+         |  37 mya |- * Ostraciidae                     24 boxfishes
+         |  15 mya |- * Aracanidae                      14 deep sea boxfishes / temperate boxfishes
+         |- unnamed                                        --
+         |    |- Balistoidei                               --
+         |    |    |- Balistidae                           triggerfishes
+         |    |    |- Monacanthidae                        filefishes
+         |    |[ Tetraodontoidei ]                         --
+         |    |- Molidae                                   ocean sunfishes
+         |    |[ unnamed ]                                 --
+         |    |- Tetraodontidae                            pufferfishes
+         |    |    |- Tetraodontinae                       --
+         |    |    |- Canthigastrinae                      --
+         |    |- Diodontidae                               porcupinefishes
+-----------------------------------------------------------------------------------------------------
+Ostraciidae (todo)
+-----------------------------------------------------------------------------------------------------
+  37 mya |[ Ostraciidae ]                               24 boxfishes
+         |- • Paracanthostracion lindsayi                • lindsay's boxfish
+         |- Lactophrys                                   3 --
+         |    |- • Lactophrys bicaudalis                 • spotted trunkfish
+         |    |- • Lactophrys trigonus                   • buffalo trunkfish
+         |    |- • Lactophrys triqueter                  • smmooth trunkfish
+         |- Lactoria                                     3 --
+         |    |- • Lactoria cornuta                      • longhorn cowfish
+         |    |- • Lactoria diaphana                     • roundbelly cowfish
+         |    |- • Lactoria fornasini                    • thronback cowfish
+         |- Tetrosomus                                   4 --
+         |    |- • Tetrosomus concatenatus               • triangular boxfish
+         |    |- • Tetrosomus gibbosus                   • camel cowfish
+         |    |- • Tetrosomus reipublicae                • smallspine turretfish
+         |    |- • Tetrosomus stellifer                  • --
+   8 mya |- Acanthostracion                              4 --
+         |    |- • Acanthostracion guineense             • west african cowfish
+         |    |- • Acanthostracion notacanthus           • island cowfish
+         |    |- • Acanthostracion polygonius            • honeycomb cowfish
+         |    |- • Acanthostracion quadricornis          • scrawled cowfish
+   8 mya |- Ostracion                                    9 --
+         |    |- • Ostracion cubicum                     • yellow boxfish
+         |    |- • Ostracion cyanurus                    • bluetail trunkfish
+         |    |- • Ostracion immaculatum                 • bluespotted boxfish
+         |    |- • Ostracion meleagris                   • white-spotted boxfish
+         |    |- • Ostracion nasus                       • shortnose boxfish
+         |    |- • Ostracion rhinorhynchos               • horn-nosed boxfish
+         |    |- • Ostracion solorense                   • reticulate boxfish
+         |    |- • Ostracion trachys                     • roughskin trunkfish
+         |    |- • Ostracion whitleyi                    • whitley's boxfishx
+-----------------------------------------------------------------------------------------------------
+Aracanidae (todo)
+-----------------------------------------------------------------------------------------------------
+  15 mya |[ Aracanidae ]                                14 deep sea boxfishes / temperate boxfishes
+         |- • Polyplacapros tyleri                       • tyler's boxfish
+         |- • Caprichthys gymnura                        • rigid boxfish / black-spotted boxfish / ornate pygmy boxfish
+         |- • Capropygia unistriata                      • spiny boxfish / black-banded pigmy boxfish
+  11 mya |- Kentrocapros                                 6 --
+         |    |- • Kentrocapros aculeatus                • itomaki basketfish
+         |    |- • Kentrocapros eco                      • --
+         |    |- • Kentrocapros flavofasciatus           • yellowstriped boxfish
+         |    |- • Kentrocapros flavimaculatus           • --
+         |    |- • Kentrocapros rosapinto                • basketfish
+         |    |- • Kentrocapros spilonotus               • hawaiian basketfish
+  3 mya  |- Anoplocapros                                 3 --
+         |    |- • Anoplocapros amygdaloides             • western smooth boxfish
+         |    |- • Anoplocapros inermis                  • eastern smooth boxfish
+         |    |- • Anoplocapros lenticularis             • white-barred boxfish
+   1 mya |- Aracana                                      2 --
+         |    |- • Aracana aurita                        • striped cowfish
+         |    |- • Aracana ornata                        • ornate cowfish
