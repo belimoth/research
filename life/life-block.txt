@@ -11662,19 +11662,14 @@ Opimoda / Deuterostomia / Sarcopterygii / Synapsida / Euarchontoglires / Rodenti
 -----------------------------------------------------------------------------------------------------
 Opimoda / Deuterostomia / Sarcopterygii / Synapsida / Euarchontoglires / Rodentia / Hystricomorpha / Caviomorpha / Octodontidae
 -----------------------------------------------------------------------------------------------------
-         |[ Octodontidae ]                                   14 octodontids; degu family
-         |- • Octodontomys gliroides                          • mountain degu
-   4 mya |[ Octodon ]                                         4 --
-         |- • Octodon bridgesii                               • bridges's degu
-         |- • Octodon degus                                   • degu / common degu
-         |- • Octodon lunatus                                 • moon-toothed degu
-         |- • Octodon pacificus                               • pacific degu / mocha island degu
+Octodontidae   --             Octodontomys gliroides    • mountain degu
+Octodontidae   --             Octodon bridgesii         • bridges's degu
+Octodontidae   --             Octodon degus             • degu / common degu
+Octodontidae   --             Octodon lunatus           • moon-toothed degu
+Octodontidae   --             Octodon pacificus         • pacific degu / mocha island degu
 
 
 
------------------------------------------------------------------------------------------------------
-Opimoda / Deuterostomia / Sarcopterygii / Synapsida / Euarchontoglires / Rodentia / Hystricomorpha / Caviomorpha / Erethizontidae
------------------------------------------------------------------------------------------------------
 Erethizontidae Chaetomyinae   Chaetomys subspinosus     • bristle-spined rat
 Erethizontidae Erethizontinae Erethizon dorsatum        • north american porcupine
 Erethizontidae Erethizontinae Coendou baturitensis      • baturite porcupine
@@ -11694,6 +11689,11 @@ Erethizontidae Erethizontinae Coendou sanctamartae      • santa marta porcupin
 Erethizontidae Erethizontinae Coendou speratus          • coandumirim
 Erethizontidae Erethizontinae Coendou spinosus          • paraguaian hairy dwarf porcupine
 Erethizontidae Erethizontinae Coendou vestitus          • brown hairy dwarf porcupine
+
+
+
+
+
 Caviidae       Hydrochoerinae Hydrochoerus hydrochaeris • greater capybara
 Caviidae       Hydrochoerinae Hydrochoerus isthmius     • lesser capybara
 Caviidae       Hydrochoerinae Kerodon acrobata          • acrobatic cavy
