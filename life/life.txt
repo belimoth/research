@@ -23825,23 +23825,26 @@ Opimoda / Protostomia / Mollusca / Bilvalvia
 Opimoda / Protostomia / Mollusca / Gastropoda
 -----------------------------------------------------------------------------------------------------
  476 mya |[ Gastropoda ]                                 80,000 gastropods
-         |- Vetigastropoda                                      --
          |- Patellogastropoda                                   true limpets
+         |[ unnamed ]                                           --
+         |- Pleurotomarioidea                                   slit snails
+         |- Neomphalida / Neomphalina / Neomphaloidea           --
+         |- * Vetigastropoda                                    --
          |[ Adenogonogastropoda ]                               --
-         |- Neritimorpha                                  2,000 sea snails, limpets, freshwater snails, land snails and slugs, esp nerite snails
+         |- * Neritimorpha / Neritopsina                  2,000 sea snails, limpets, freshwater snails, land snails and slugs, esp nerite snails
          |[ Apogastropoda ]                                     --
-         |- Caenogastropoda                                     periwinkles, cowries, wentletraps, moon snails, murexes, cone snails and turrids
+         |- * Caenogastropoda                                   periwinkles, cowries, wentletraps, moon snails, murexes, cone snails and turrids
  260 mya |[ Heterobranchia ]                                    --
-         |- Allogastropoda                                      "lower heterobranchia"
+         |= * Allogastropoda                                    lower heterobranchia
  242 mya |[ Euthyneura ]                                        --
          |- Acteonacea                                          --
          |    |- Rissoelloidea                                  --
          |    |- Acteonoidea                                    --
          |- Ringipleura                                         --
          |    |- Ringiculoidea / Ringiculidae                   --
->149 mya |    |- Nudipleura                                     --
+      149 mya |- Nudipleura                                     --
          |    |    |- Pleurobranchomorpha / Pleurobranchidae    --
- 149 mya |    |    |- Nudibranchia                        3,000 nudibranchs
+         | 149 mya |- Nudibranchia                        3,000 nudibranchs
          |    |    |    |- Doridina / Anthobranchia             dorids; dorid nudibranchs
          |    |    |    |- Dexiarchia                           --
          |    |    |    |    |- Doridoxida                      dorodoxids; dorodoxid nudibranchs
@@ -23849,11 +23852,40 @@ Opimoda / Protostomia / Mollusca / Gastropoda
          |    |    |    |    |    |- Euarminida                 --
          |    |    |    |    |    |- Dendronotida               --
          |    |    |    |    |    |- Aeolidida                  aeolids; aeolid nudibranchs
-         |[ Tectipleura ]                                       --
+ 175 mya |[ Tectipleura ]                                       --
          |- Euopisthobranchia                                   --
- 236 mya |[ Panpulmonata ]                                      snails and slugs
+       72 mya |- Umbraculoidea                                  "unusual false limpets"
+         |    |    |- Umbraculidae
+         |    |    |- Tylodinidae / Tylodina                  7 --
+         |    |    |    |- ◦ Tylodina americana               ◦ --
+         |    |    |    |- ◦ Tylodina corticalis              ◦ --
+         |    |    |    |- ◦ Tylodina duebenii                ◦ --
+         |    |    |    |- • Tylodina fungina                 • yellow umbrella slug / mushroom sidegill slug
+         |    |    |    |- • Tylodina perversa                • yellow umbrella slug
+         |    |    |    |- ◦ Tylodina rafinesquii             ◦ --
+         |    |    |    |- ◦ Tylodina spongotheras            ◦ --
+         |    |- Cephalaspidea ss
+         |    |- Runcinacea
+         |    |- Anaspidea
+       88 mya |- Pteropoda                                      pteropods
+         |    |    |- Gymnosomata                               sea angels
+         |    |    |- Thecosomata                               sea butterflies
+         |    |    |    |- Pseudothecosomata                    --
+         |    |    |    |    |- Peraclidoidea / Peraclididae    --
+         |    |    |    |    |[ Cymbulioidea ]                  --
+         |    |    |    |    |- Cymbuliidae                     --
+         |    |    |    |    |- Desmopteridae                   --
+         |    |    |    |[ Cavolinioidea  / Euthecosomata ]     --
+         |    |    |    |- Limacinidae
+         |    |    |    |- Cavoliniidae
+         |    |    |    |- Cliidae
+         |    |    |    |- Creseidae
+         |    |    |    |- Cuvierinidae
+         |    |    |    |- Praecuvierinidae
+
+>236 mya |[ Panpulmonata ]                                      snails and slugs
          |- etc                                                 --
- 189 mya |[ Eupulmonata ]                                       air-breathing snails, mostly terrestrial, some intertidal or coastal
+>189 mya |[ Eupulmonata ]                                       air-breathing snails, mostly terrestrial, some intertidal or coastal
          |- Ellobiida / Ellobioidea                             --
          |    |- Ellobiidae                                     hollow-shelled snails
          |    |- Otinidae / Otina                             1 --
@@ -23863,7 +23895,7 @@ Opimoda / Protostomia / Mollusca / Gastropoda
          |    |[ Veronicelloidea ]                              primarily terrestrial
          |    |- Veronicellidae                                 leatherleaf slugs
          |    |- Rathouisiidae                                  --
-         |[ Stylommatophora ]                            20,500 --
+>269 mya |[ Stylommatophora ]                            20,500 --
          |- Elasmognatha                                        --
          |    |- Succineoidea                                   --
          |    |- Athoracophoroidea                              --
@@ -23980,6 +24012,164 @@ Opimoda / Protostomia / Mollusca / Gastropoda
          |    |    |    |- ◦ Epiphragmophora walshi           ◦ --
          |    |    |    |- ◦ Epiphragmophora webbi            ◦ --
          |    |    |    |- ◦ Epiphragmophora zilchi           ◦ --
+
+
+-----------------------------------------------------------------------------------------------------
+Patellogastropoda
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Vetigastropoda
+-----------------------------------------------------------------------------------------------------
+
+
+
+         |- Vetigastropoda                                       --
+         |    |- ◦ Sahlingia xandaros                          ◦ --
+         |    |- Ataphridae                                      --
+         |    |    |- todo
+         |    |- Pendromidae / Trachysmatidae                 22 --
+         |    |    |- ◦ Pendroma perplexa                      ◦ --
+         |    |    |- Rugulina                                 6 --
+         |    |    |    |- ◦ Rugulina antarctica               ◦ --
+         |    |    |    |- ◦ Rugulina fragilis                 ◦ --
+         |    |    |    |- ◦ Rugulina ignobilis                ◦ --
+         |    |    |    |- ◦ Rugulina monterosatoi             ◦ --
+         |    |    |    |- ◦ Rugulina tenuis                   ◦ --
+         |    |    |    |- ◦ Rugulina verrilli                 ◦ --
+         |    |    |- Trachysma                                ? --
+         |    |- Angarioidea
+         |    |- Cocculinoidea
+         |    |- Fissurelloidea                                  keyhole limpets
+         |    |- Haliotoidea                                     abalones
+         |    |- Lepetelloidea
+         |    |- Lepetodriloidea                                 hydrothermal vent limpets
+         |    |- Scissurelloidea
+         |    |- Seguenzioidea
+         |    |- Trochoidea                                      top snails
+         |    |- Turbinoidea                                     turban snails - In 2008 this superfamily has been split into Trochoidea and Phasianelloidea
+
+
+-----------------------------------------------------------------------------------------------------
+Neritimorpha
+-----------------------------------------------------------------------------------------------------
+         |[ Neritimorpha / Neritopsina ]                  2,000 sea snails, limpets, freshwater snails, land snails and slugs, esp nerite snails
+ 295 mya |[ Cycloneritida / Cycloneritimorpha ]            --
+         |- Helicinoidea                                   terrestrial snails
+         |    |- Helicinidae
+         |    |- Neritiliidae
+         |    |- Proserpinellidae
+         |    |- Proserpinidae
+         |- Hydrocenoidea / Hydrocenidae                   mini terrestrial snails / cave snails
+  80 mya |- Neritoidea                                     mostly sea snails; nerites, etc
+         |    |- Neritidae                                 nerites; nerite snails
+         |    |- * Phenacolepadidae                        --
+         |- Neritopsoidea                                9 --
+       52 mya |- Neritopsidae / Neritopsinae             7 sea snails
+         |    |     |- ◦ Pluviostilla palauensis         ◦ --
+         |    |     |[ Neritopsis ]                      6 --
+         |    |     |- ◦ Neritopsis aqabaensis           ◦ --
+         |    |     |- ◦ Neritopsis atlantica            ◦ --
+         |    |     |- ◦ Neritopsis benoisti             ◦ --
+         |    |     |- ◦ Neritopsis interlirata          ◦ --
+         |    |     |- ◦ Neritopsis radula               ◦ --
+         |    |     |- ◦ Neritopsis spinigera            ◦ --
+         |    |- Titiscaniidae / Titiscania              2 slug-like shell-less sea snails
+         |    |     |- ◦ Titiscania limacina             ◦ --
+         |    |     |- ◦ Titiscania shinkishihataii      ◦ --
+
+
+
+-----------------------------------------------------------------------------------------------------
+Neritimorpha / Phenacolepadidae
+-----------------------------------------------------------------------------------------------------
+         |[ Phenacolepadidae ]                                  --
+         |- Phenacolepadinae                                    --
+         |    |- Hyalopatina                                  3 --
+         |    |    |- ◦ Hyalopatina nakamigawai               ◦ --
+         |    |    |- ◦ Hyalopatina planata                   ◦ --
+         |    |    |- ◦ Hyalopatina rushii                    ◦ --
+         |    |- Magadis                                      ? --
+         |    |- Plesiothyreus                               26 --
+         |    |    |- ◦ Plesiothyreus aculeatus               ◦ --
+         |    |    |- ◦ Plesiothyreus arabicus                ◦ --
+         |    |    |- ◦ Plesiothyreus brocki                  ◦ --
+         |    |    |- ◦ Plesiothyreus cancellatus             ◦ --
+         |    |    |- ◦ Plesiothyreus cinnamomeus             ◦ --
+         |    |    |- ◦ Plesiothyreus compressus              ◦ --
+         |    |    |- ◦ Plesiothyreus cosmanni                ◦ --
+         |    |    |- ◦ Plesiothyreus cytherae                ◦ --
+         |    |    |- ◦ Plesiothyreus elongatus               ◦ --
+         |    |    |- ◦ Plesiothyreus evansi                  ◦ --
+         |    |    |- ◦ Plesiothyreus fischeri                ◦ --
+         |    |    |- ◦ Plesiothyreus galathea                ◦ --
+         |    |    |- ◦ Plesiothyreus granocostatus           ◦ --
+         |    |    |- ◦ Plesiothyreus granulosus              ◦ --
+         |    |    |- ◦ Plesiothyreus guttatus                ◦ --
+         |    |    |- ◦ Plesiothyreus hamillei                ◦ --
+         |    |    |- ◦ Plesiothyreus indicus                 ◦ --
+         |    |    |- ◦ Plesiothyreus malonei                 ◦ --
+         |    |    |- ◦ Plesiothyreus newtoni                 ◦ --
+         |    |    |- ◦ Plesiothyreus omanensis               ◦ --
+         |    |    |- ◦ Plesiothyreus pararabicus             ◦ --
+         |    |    |- ◦ Plesiothyreus peelae                  ◦ --
+         |    |    |- ◦ Plesiothyreus puntarenae              ◦ --
+         |    |    |- ◦ Plesiothyreus radiatus                ◦ --
+         |    |    |- ◦ Plesiothyreus reticulatus             ◦ --
+         |    |    |- ◦ Plesiothyreus scobinatus              ◦ --
+         |    |- Zacalantica                                  7 --
+         |    |    |- ◦ Zacalantica galathea                  ◦ --
+         |    |    |- ◦ Zacalantica laevicostalis             ◦ --
+         |    |    |- ◦ Zacalantica linguaviverrae            ◦ --
+         |    |    |- ◦ Zacalantica sagittifer                ◦ --
+         |    |    |- ◦ Zacalantica senta                     ◦ --
+         |    |    |- ◦ Zacalantica tenuisculpta              ◦ --
+         |    |    |- ◦ Zacalantica unguiformis               ◦ --
+         |- Shinkailepadinae                                 10 --
+         |    |- ◦ Divia briandi                              ◦ --
+         |    |- ◦ Thalassonerita naticoidea                  ◦ --
+         |    |[ Shinkailepas ]                               8 --
+         |    |- ◦ Shinkailepas conspira                      ◦ --
+         |    |- ◦ Shinkailepas cornuthauma                   ◦ --
+         |    |- ◦ Shinkailepas gigas                         ◦ --
+         |    |- ◦ Shinkailepas kaikatensis                   ◦ --
+         |    |- ◦ Shinkailepas myojinensis                   ◦ --
+         |    |- ◦ Shinkailepas tiarasimia                    ◦ --
+         |    |- ◦ Shinkailepas tollmanni                     ◦ --
+         |    |- ◦ Shinkailepas tufari                        ◦ --
+
+
+
+-----------------------------------------------------------------------------------------------------
+Caenogastropoda
+-----------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+-----------------------------------------------------------------------------------------------------
+Allogastropoda
+-----------------------------------------------------------------------------------------------------
+         |- Allogastropoda 1 / Valvatoidea                      lower heterobranchia 1
+         |- Allogastropoda 2 / Orbitestelloidea                 lower heterobranchia 2
+         |- Allogastropoda 3 / Cimoidea                         lower heterobranchia 3
+         |- Allogastropoda 4 / Rissooidea                       lower heterobranchia 4
+         |- Allogastropoda 5 / Acteonoidea                      lower heterobranchia 5
+
+
+
+
+
+
+
+
+
 -----------------------------------------------------------------------------------------------------
 
    _____           _           _                       _
